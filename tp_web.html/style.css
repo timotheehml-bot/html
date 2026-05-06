@@ -1,0 +1,169 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000000; /
+    color: #ffffff;
+    font-family: 'Barlow', sans-serif;
+    overflow-x: hidden;
+}
+
+
+#nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 50px;
+    z-index: 1000;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.8), transparent);
+}
+
+.nav-logo {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: 5px;
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.nav-logo span {
+    color: #c5a059; 
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #a0a0a0;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    transition: 0.4s;
+}
+
+.nav-links a:hover {
+    color: #ffffff;
+}
+
+.nav-cta {
+    padding: 12px 28px;
+    border: 1px solid #c5a059;
+    text-decoration: none;
+    color: #c5a059;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    transition: 0.4s;
+}
+
+.nav-cta:hover {
+    background: #c5a059;
+    color: #000000;
+}
+
+/* --- HERO SECTION AVEC CHIRON --- */
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 0 10%;
+    position: relative;
+    
+    /* Image de la Bugatti Chiron avec dégradé pour le texte */
+    background: 
+        linear-gradient(to right, rgba(0,0,0,0.9) 20%, rgba(0,0,0,0.2) 50%, rgba(0,0,0,0.8) 100%),
+        url('');
+    
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    z-index: 2;
+    max-width: 650px;
+}
+
+.hero-eyebrow {
+    color: #c5a059;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    font-size: 0.75rem;
+    margin-bottom: 20px;
+}
+
+.hero-title {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 5.5rem;
+    text-transform: uppercase;
+    line-height: 0.85;
+    margin-bottom: 25px;
+}
+
+.hero-title em {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    text-transform: lowercase;
+    color: #c5a059;
+    display: block;
+}
+
+.hero-sub {
+    color: #cccccc;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+/* --- BOUTONS --- */
+.hero-actions {
+    display: flex;
+    gap: 20px;
+}
+
+.btn-primary {
+    background: #ffffff;
+    color: #000000;
+    padding: 20px 40px;
+    text-decoration: none;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background: #c5a059;
+}
+
+.btn-ghost {
+    border: 1px solid #ffffff;
+    color: #ffffff;
+    padding: 20px 40px;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    transition: 0.3s;
+}
+
+.btn-ghost:hover {
+    background: rgba(255,255,255,0.1);
+}
+.hero {
+    width: 100%;
+    height: 100vh;
+    background-image: url("images/bugatti.png");
+    background-size: cover;
+    background-position: center;
+}
