@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bugatti — Crafted for Eternity</title>
+    <link rel="stylesheet" href="style.css">    
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Barlow:wght@300;400;500;600&family=Barlow+Condensed:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    
+    <nav id="nav">
+        <a href="#" class="nav-logo">BUGATTI<span>.</span></a>
+        <ul class="nav-links">
+            <li><a href="#models">Models</a></li>
+            <li><a href="#legacy">Legacy</a></li>
+            <li><a href="#craftsmanship">Craftsmanship</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="#contact" class="nav-cta">Configure</a>
+    </nav>
+
+  
+    <section class="hero" id="hero">
+        <div class="hero-bg" id="heroBg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-overlay-left"></div>
+        <div class="hero-content">
+            <p class="hero-eyebrow">Molsheim, France · Since 1909</p>
+            <h1 class="hero-title">Art<em>de vivre.</em></h1>
+            <p class="hero-sub">Where engineering transcends mechanics and becomes pure philosophy. Every Bugatti is created not to be fast — but to be eternal.</p>
+            <div class="hero-actions">
+                <a href="#models" class="btn-primary">Explore Models</a>
+                <a href="#legacy" class="btn-ghost">
+                    Our Story
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M3 8h10M9 4l4 4-4 4"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    
+    <div class="stats-bar">
+        <div class="stat-item">
+            <div class="stat-num">1500<span> hp</span></div>
+            <div class="stat-label">Peak Power</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-num">2.4<span> s</span></div>
+            <div class="stat-label">0 - 100 km/h</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-num">490<span> km/h</span></div>
+            <div class="stat-label">Top Speed</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-num">16<span> cyl</span></div>
+            <div class="stat-label">W16 Engine</div>
+        </div>
+    </div>
+
+    
+    <section id="legacy">
+        <div class="legacy">
+            <div class="legacy-text reveal">
+                <div class="section-label">Heritage</div>
+                <h2 class="section-title">Over a century<br>of <em style="font-style:italic; color:var(--gold-light)">perfection</em></h2>
+                <p class="legacy-body">Founded by Ettore Bugatti in 1909, the marque has always stood apart — not as an automobile manufacturer, but as an atelier of art. Each car produced is the result of thousands of hours of handcrafted precision, fusing aesthetic mastery with mechanical genius.</p>
+                <a href="#models" class="btn-primary">Discover the Collection</a>
+            </div>
+            <div class="legacy-img reveal" style="transition-delay:0.2s">
+                <img src="https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=900&q=85&fm=jpg" alt="Bugatti Heritage" loading="lazy">
+                <div class="legacy-img-label">Atelier de Molsheim — Est. 1909</div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="models" class="models">
+        <div class="models-header">
+            <div>
+                <div class="section-label">The Collection</div>
+                <h2 class="section-title">Our Models</h2>
+            </div>
+            <a href="#contact" class="btn-ghost" style="color:rgb(255, 253, 253)">
+                View all
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M3 8h10M9 4l4 4-4 4"/>
+                </svg>
+            </a>
+        </div>
+
+        <div class="models-grid">
+          
+            <div class="model-card">
+                <div class="model-img">
+                    <img src="https://images.unsplash.com/photo-1661198550180-2ba17bfe108c?w=900&q=85&fm=jpg" alt="Bugatti Chiron" loading="lazy">
+                    <div class="model-img-overlay"></div>
+                    <div class="model-num">01</div>
+                </div>
+                <div class="model-info">
+                    <div class="model-tag">Flagship Hypercar</div>
+                    <div class="model-name">Chiron</div>
+                    <div class="model-sub">The Absolute</div>
+                    <p class="model-desc">The pinnacle of automotive engineering. Powered by an 8.0-litre quad-turbocharged W16 engine, the Chiron defines what is possible when art meets science.</p>
+                    <div class="model-specs">
+                        <div class="spec-item">
+                            <div class="spec-val">1,500<span> hp</span></div>
+                            <div class="spec-key">Power</div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-val">2.4<span> s</span></div>
+                            <div class="spec-key">0-100</div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-val">420<span> km/h</span></div>
+                            <div class="spec-key">Top Speed</div>
+                        </div>
+                    </div>
+                    <div class="model-footer">
+                        <div class="model-price">Starting from <strong>€ 3,000,000</strong></div>
+                        <a href="#contact" class="model-btn">
+                            Discover
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M3 8h10M9 4l4 4-4 4"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+</body>
+</html>
