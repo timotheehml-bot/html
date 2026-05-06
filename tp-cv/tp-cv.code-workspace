@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../tp-inscription"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "tp-inscription"
+	}
+}
