@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Formulaire d'inscription</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" type="image/png/" href="favicon.ico">
+</head>
+
+<body>
+
+    <h1>Inscription</h1>
+
+    <form method="POST">
+
+        <div>
+            <label for="prenom">Prénom :</label>
+            <input type="text" id="prenom" name="prenom">
+        </div><br>
+
+        <div>
+            <label for="nom">Nom :</label>
+            <input type="text" id="nom" name="nom">
+        </div><br>
+
+        <div>
+            <label for="email">Email :</label>
+            <input type="email" id="email" name="email">
+        </div><br>
+
+        <div>
+            <label for="mdp">Mot de passe :</label>
+            <input type="password" id="mdp" name="mdp">
+        </div><br>
+
+        <div class="container">
+            <p>Genre :</p>
+            <input type="radio" name="genre" value="homme" id="man"><label for="man"> Homme</label>
+            <input type="radio" name="genre" value="femme" id="woman"><label for="woman"> Femme</label>
+            <input type="radio" name="genre" value="non_binaire" id="non_binary"><label for="non_binary">
+                Non-binaire</label>
+            <input type="radio" name="genre" value="autre" id="other"><label for="other"> Autre</label>
+
+
+            <p>Loisirs :</p>
+            <input type="checkbox" name="loisir" value="sport" id="sport"><label for="sport"> Sport</label>
+            <input type="checkbox" name="loisir" value="lecture" id="lecture"><label for="lecture"> Lecture</label>
+            <input type="checkbox" name="loisir" value="musique" id="musique"><label for="musique"> Musique</label>
+        </div>
+
+        <label for="pays">Pays :</label>
+        <select id="pays" name="pays">
+            <option value="france">France</option>
+            <option value="belgique">Belgique</option>
+            <option value="canada">Canada</option>
+            <option value="amérique">Amérique</option>
+            <option value="martien">Martien</option>
+        </select>
+
+
+        <br>
+        <br>
+        <label for="bio">Biographie :</label>
+        <textarea id="bio" name="bio"></textarea><br>
+
+
+        <br>
+        <button type="submit">S'inscrire</button>
+
+
+    </form>
+
+</body>
+
+</html>
